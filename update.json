@@ -1,7 +1,7 @@
 {
     "*": {
-        "version": "1.1.0",
-        "download_url": "https://github.com/MaitreAntho/pelican-resource-advisor/releases/download/v1.1.0/resource-advisor.zip",
-        "sha256": "b53b13a90ed9276cd0277b5fb0556611d1cfb8225442a3c1b0b96c16d69ebcd5"
+        "version": "1.1.1",
+        "download_url": "https://github.com/MaitreAntho/pelican-resource-advisor/releases/download/v1.1.1/resource-advisor.zip",
+        "sha256": "cc8347784a4271f32d59f1aceca69aee4a794c52ac7a9a10b7cdcdc4db0eb95d"
     }
 }

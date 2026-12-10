@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1
+
+Changed
+- Updated the plugin's Hub update URL from hub.pelican.dev to pelican.dev (the Hub is moving to the new domain; the old URL still redirects).
+
 ## 1.1.0
 
 New

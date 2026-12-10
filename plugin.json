@@ -2,11 +2,11 @@
     "id": "resource-advisor",
     "name": "Resource Advisor",
     "author": "MaitreAntho",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "description": "Tracks the memory, disk and CPU use of every server and tells administrators which servers need more resources, or could do with less, with one click to apply the change.",
     "category": "plugin",
     "url": "https://github.com/MaitreAntho/pelican-resource-advisor",
-    "update_url": "https://hub.pelican.dev/plugins/resource-advisor/update.json",
+    "update_url": "https://pelican.dev/plugins/resource-advisor/update.json",
     "namespace": "MaitreAntho\\ResourceAdvisor",
     "class": "ResourceAdvisorPlugin",
     "panels": [
